@@ -1,0 +1,136 @@
+/* HEADER MODULE — refined ivory, ink & champagne */
+.topline {
+    display: none !important
+}
+
+.site-header {
+    background: rgba(255, 255, 255, .97);
+    border-bottom: 1px solid #eee8df;
+    box-shadow: 0 8px 30px rgba(39, 32, 26, .055)
+}
+
+.nav-wrap {
+    height: 94px;
+    gap: 24px
+}
+
+.brand {
+    gap: 13px;
+    min-width: 250px
+}
+
+.brand-logo {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    flex: 0 0 auto
+}
+
+.brand-name {
+    color: #272321;
+    font-size: 1.02rem;
+    letter-spacing: .055em
+}
+
+.brand-name small {
+    color: #a77b43;
+    letter-spacing: .25em
+}
+
+.nav-links {
+    gap: clamp(13px, 2vw, 27px);
+    color: #393431;
+    font-size: .88rem
+}
+
+.nav-links>a,
+.nav-drop>button {
+    font-weight: 650;
+    letter-spacing: .01em
+}
+
+.nav-links>a:after,
+.nav-drop>button:after {
+    background: #b88b55;
+    height: 2px
+}
+
+.nav-links>a:hover,
+.nav-drop>button:hover {
+    color: #a77b43
+}
+
+.nav-drop>button {
+    padding-inline: 0
+}
+
+.drop-menu {
+    top: calc(100% + 12px);
+    border: 1px solid #eee5da;
+    border-radius: 18px;
+    padding: 12px;
+    background: #fff;
+    box-shadow: 0 22px 55px rgba(39, 32, 26, .13)
+}
+
+.drop-menu a {
+    padding: 12px 14px;
+    color: #393431
+}
+
+.drop-menu a:hover {
+    background: #f8f3ed;
+    color: #9a6d38
+}
+
+.nav-cta {
+    background: #272321;
+    border-color: #272321;
+    color: #fff;
+    padding: 12px 20px
+}
+
+.nav-cta:hover {
+    background: #a77b43;
+    border-color: #a77b43;
+    color: #fff
+}
+
+.menu-toggle {
+    color: #272321;
+    border-color: #e8dfd4
+}
+
+@media(max-width:980px) {
+    .nav-wrap {
+        height: 82px
+    }
+
+    .nav-links {
+        gap: 13px
+    }
+
+    .brand {
+        min-width: 0
+    }
+}
+
+@media(max-width:720px) {
+    .nav-wrap {
+        height: 74px
+    }
+
+    .brand-logo {
+        width: 46px;
+        height: 46px
+    }
+
+    .nav-links {
+        top: 74px;
+        background: #fff
+    }
+
+    .nav-cta {
+        display: none
+    }
+}

@@ -1,0 +1,51 @@
+/* GEHLOT MARBLE — final polish layer (loaded last) */
+:root{--gm-gold:#ae8049;--gm-gold-2:#d9bd98;--gm-char:#292321;--gm-cream:#f8f4ee}
+html{scroll-behavior:smooth}
+::selection{background:#e8d4b4;color:#292321}
+
+/* header: glass + shadow */
+.site-header{background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);box-shadow:0 1px 0 #eee7df,0 10px 30px rgba(39,30,24,.05)}
+.brand-name{letter-spacing:.14em}
+
+/* buttons: champagne gradient + lift */
+.btn{transition:transform .25s ease,box-shadow .25s ease,background .25s ease;box-shadow:0 8px 20px rgba(41,35,33,.14)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(174,128,73,.28)}
+.hero .btn:not(.outline),.nav-cta:hover{background:linear-gradient(135deg,#d9bd98,#ae8049);border-color:#ae8049;color:#211b19}
+.wa-btn{background:#1fb35e!important;border-color:#1fb35e!important;color:#fff!important;display:inline-flex;align-items:center;gap:8px}
+.wa-btn:before{content:"";width:18px;height:18px;background:currentColor;-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L0 24l6.5-1.7a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.4z'/></svg>") center/contain no-repeat;mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L0 24l6.5-1.7a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.4z'/></svg>") center/contain no-repeat}
+.wa-btn:hover{background:#18964f!important}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* cards: lift + gold edge */
+.feature-card,.why-card,.product-card,.article-card,.quote-card{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,border-color .35s ease}
+.feature-card:hover,.why-card:hover,.product-card:hover,.article-card:hover{transform:translateY(-6px);box-shadow:0 26px 60px rgba(39,30,24,.14);border-color:#d9bd98}
+.feature-card img,.product-card img,.article-card img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.feature-card:hover img,.product-card:hover img,.article-card:hover img{transform:scale(1.06)}
+
+/* section headings: gold rule */
+.section-head h2{position:relative}
+.section-head h2:after{content:"";display:block;width:64px;height:3px;margin:16px auto 0;border-radius:3px;background:linear-gradient(90deg,#d9bd98,#ae8049)}
+.section-head[style*="left"] h2:after,.intro-copy h2:after{margin-left:0}
+
+/* SEO about block */
+.seo-about{background:linear-gradient(180deg,#fff,#f8f4ee)}
+.seo-about .hi{font-size:1.15rem;color:#ae8049;font-weight:600}
+.seo-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;max-width:1100px;margin:0 auto}
+.seo-cols p{background:#fff;border:1px solid #eee7df;border-radius:20px;padding:26px;box-shadow:0 10px 30px rgba(39,30,24,.05);line-height:1.75}
+.seo-cols a{color:#a47743;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){.seo-cols{grid-template-columns:1fr}}
+
+/* footer Hindi line */
+.footer-hi{text-align:center;color:#d9bd98;font-size:.95rem;letter-spacing:.04em;padding:20px 0 6px;border-top:1px solid rgba(255,255,255,.08);margin-top:26px}
+
+/* floating actions: WhatsApp (pulse) + Call */
+.float-wa{right:20px;bottom:22px;width:60px;height:60px;animation:gmPulse 2.4s infinite}
+.float-wa:before{content:"WhatsApp";position:absolute;right:70px;background:#fff;color:#1f2a24;font:600 13px/1 system-ui,sans-serif;padding:9px 12px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.14);opacity:0;transform:translateX(8px);transition:.25s;pointer-events:none;white-space:nowrap}
+.float-wa:hover:before{opacity:1;transform:none}
+.float-call{position:fixed;right:20px;bottom:94px;z-index:60;width:50px;height:50px;border-radius:50%;background:#292321;color:#e3c88e;display:grid;place-items:center;border:3px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.22);transition:transform .2s}
+.float-call:hover{transform:scale(1.08)}
+.float-call svg{width:22px;height:22px;fill:currentColor}
+.back-top{bottom:156px;right:26px}
+@keyframes gmPulse{0%{box-shadow:0 0 0 0 rgba(31,179,94,.5),0 12px 28px rgba(24,150,82,.28)}70%{box-shadow:0 0 0 16px rgba(31,179,94,0),0 12px 28px rgba(24,150,82,.28)}100%{box-shadow:0 0 0 0 rgba(31,179,94,0),0 12px 28px rgba(24,150,82,.28)}}
+@media(prefers-reduced-motion:reduce){.float-wa{animation:none}html{scroll-behavior:auto}}
+@media(max-width:600px){.float-wa{right:14px;bottom:16px;width:56px;height:56px}.float-call{right:15px;bottom:84px;width:46px;height:46px}.back-top{right:20px;bottom:142px}.hero-cta .btn{flex:1 1 100%;justify-content:center;text-align:center}}

@@ -1,0 +1,6 @@
+/* GLOBAL PREMIUM THEME */
+:root{--ink:#292522;--green:#302a27;--green2:#51443b;--gold:#ae8049;--gold2:#d9bd98;--paper:#fff;--cream:#f8f4ee;--muted:#81776f;--line:#eee7df;--shadow:0 18px 50px rgba(39,30,24,.09);--radius:24px}
+body{background:#fff;color:#292522}h1,h2,h3,.serif{color:#302a27}.eyebrow{color:#a77b43}.eyebrow:before{background:#b88b55}
+.btn{background:#302a27;border-color:#302a27}.btn:hover{background:#ad804d;border-color:#ad804d}.btn.outline{color:#302a27;border-color:#c9b08f}.btn.outline:hover{color:#fff}
+.hero-shell{background:#292321}.hero-shade{background:linear-gradient(90deg,rgba(23,19,17,.83),rgba(23,19,17,.42) 52%,rgba(23,19,17,.08))}.hero .btn{background:#c49a67;border-color:#c49a67;color:#292321}.hero .btn.outline{background:transparent;border-color:#fff;color:#fff}
+.soft{background:#f8f4ee}.stat strong{color:#a77b43}.faq-item summary{color:#302a27}.faq-item summary:after{color:#ae8049}.map-placeholder{background:#f2e9dd;color:#302a27}

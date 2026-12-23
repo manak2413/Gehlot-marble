@@ -1,0 +1,149 @@
+/* PAGE MODULE — consistent editorial layouts */
+.page-hero {
+    background: linear-gradient(115deg, #fbf8f3 0%, #fff 55%, #f4eee6 100%);
+    border-bottom: 1px solid #eee7df
+}
+
+.page-hero h1 {
+    max-width: 850px;
+    color: #292522
+}
+
+.page-hero p {
+    font-size: 1.02rem;
+    line-height: 1.8
+}
+
+.section.soft {
+    background: linear-gradient(180deg, #faf7f2, #f7f2eb)
+}
+
+.contact-panel {
+    background: linear-gradient(145deg, #302a27, #1f1b19);
+    box-shadow: 0 20px 45px rgba(30, 24, 20, .13)
+}
+
+.contact-panel h2,
+.contact-panel h3 {
+    color: #fff
+}
+
+.contact-line {
+    border-color: #ffffff24
+}
+
+.contact-line b {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #e5c69c
+}
+
+.contact-line b:before {
+    content: '✦';
+    display: grid;
+    place-items: center;
+    width: 29px;
+    height: 29px;
+    border-radius: 10px;
+    background: #ffffff16;
+    color: #e5c69c
+}
+
+.contact-form {
+    border-radius: 26px;
+    border-color: #eee7df;
+    box-shadow: 0 18px 42px rgba(40, 31, 25, .07)
+}
+
+.field label {
+    color: #38312d
+}
+
+.field input,
+.field textarea,
+.field select {
+    background: #fdfbf8;
+    border-color: #e9e1d7;
+    border-radius: 14px
+}
+
+.location-grid {
+    gap: 22px;
+    align-items: stretch
+}
+
+.location-card {
+    border-radius: 25px;
+    border-color: #eee7df;
+    box-shadow: 0 15px 35px rgba(40, 31, 25, .08)
+}
+
+.location-card.info {
+    background: linear-gradient(145deg, #302a27, #1e1a18);
+    padding: 32px
+}
+
+.location-card.info h3 {
+    color: #f3dfc2;
+    font-size: 1.35rem
+}
+
+.location-card.info p,
+.location-card.info a {
+    color: #f0e9e1;
+    line-height: 1.75
+}
+
+.location-card.info p {
+    padding-left: 2px
+}
+
+.map-placeholder {
+    background: linear-gradient(145deg, #f5eee4, #e9ded0);
+    color: #38312d
+}
+
+.map-placeholder a {
+    color: #8e6538
+}
+
+.location-card.info p {
+    position: relative;
+    padding-left: 42px;
+    margin: 18px 0;
+    min-height: 30px
+}
+
+.location-card.info p:before {
+    position: absolute;
+    left: 0;
+    top: 1px;
+    width: 29px;
+    height: 29px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    background: rgba(255, 255, 255, .12);
+    border: 1px solid rgba(232, 201, 159, .28);
+    color: #e8c99f;
+    font-size: 15px
+}
+
+.location-card.info p:nth-of-type(1):before {
+    content: '⌖'
+}
+
+.location-card.info p:nth-of-type(2):before {
+    content: '☎'
+}
+
+.location-card.info p:nth-of-type(3):before {
+    content: '✉'
+}
+
+.location-card.info .btn {
+    background: #c39a67 !important;
+    border-color: #c39a67 !important;
+    color: #292321 !important
+}

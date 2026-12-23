@@ -1,0 +1,27 @@
+/* CARDS MODULE — richer imagery, clearer category markers */
+.feature-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.feature-card{min-height:390px;border:1px solid rgba(185,145,91,.25);border-radius:25px;box-shadow:0 16px 38px rgba(37,29,23,.11);isolation:isolate}
+.feature-card:after{background:linear-gradient(0deg,rgba(25,22,20,.88),rgba(25,22,20,.05) 72%)}
+.feature-card .card-copy{left:24px;right:22px;bottom:25px}
+.feature-card h3{font-size:1.42rem;letter-spacing:-.015em}
+.feature-card p{font-size:.88rem;line-height:1.55;max-width:260px}
+.feature-card .arrow{width:42px;height:42px;background:#c39a63;color:#fff;border:0;font-size:1.15rem}
+.product-grid{gap:24px}
+.product-card{border:1px solid #eee7df;border-radius:23px;box-shadow:0 12px 30px rgba(40,31,25,.065);transition:transform .35s,box-shadow .35s,border-color .35s}
+.product-card:hover{transform:translateY(-8px);border-color:#d8bd99;box-shadow:0 22px 48px rgba(40,31,25,.13)}
+.product-card img{height:260px;transition:transform .65s}
+.product-card:hover img{transform:scale(1.045)}
+.product-info{padding:22px 22px 20px}
+.product-info .tag{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:#f7f0e7;color:#9b7040;font-size:.7rem;letter-spacing:.12em}
+.product-info .tag:before{content:'✦';font-size:.82rem;color:#bb925d}
+.product-info h3{font-size:1.27rem;margin:13px 0 8px}
+.product-info p{font-size:.88rem;line-height:1.65;min-height:84px}
+.product-foot{color:#8f673b;border-color:#eee7df;padding-top:15px}
+.why-card{border-radius:23px;padding:30px;border-color:#eee7df;box-shadow:0 12px 30px rgba(40,31,25,.045);transition:.3s}
+.why-card:hover{transform:translateY(-5px);box-shadow:0 20px 38px rgba(40,31,25,.09)}
+.why-icon{width:60px;height:60px;border-radius:19px;background:linear-gradient(145deg,#fbf5ed,#f0e3d2);color:#a77b43;font-size:27px;box-shadow:inset 0 0 0 1px #eadbc8}
+.quote-card,.review-card,.article-card{border-radius:22px;border-color:#eee7df;box-shadow:0 10px 26px rgba(40,31,25,.045)}
+.image-frame,.project-band img,.content-two img{border-radius:28px}
+@media(max-width:980px){.feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product-card img{height:235px}}
+@media(max-width:720px){.feature-grid,.product-grid{gap:14px}.feature-card{min-height:290px}.product-card img{height:205px}.product-info{padding:17px}.product-info p{min-height:unset}}
+@media(max-width:420px){.feature-grid{grid-template-columns:1fr}.feature-card{min-height:340px}}
