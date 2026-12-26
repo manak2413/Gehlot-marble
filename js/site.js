@@ -2,7 +2,7 @@
 const CONFIG = {
   whatsapp: '917976914414',   // country code + number, digits only
   phone: "+91 7976914414",
-  email: "artgehlot@gmail.com",
+  email: "info@gehlotartmakranamarble.com",
   address: "Bye Pass Road, Near Gurudwara, Makrana, Rajasthan 341505, India",
   map: "https://www.google.com/maps/search/?api=1&query=Reliance+Petrol+Pump+Borwar+Bypass+Road+Makrana+Rajasthan+341505",
   instagram: "https://www.instagram.com/gehlotartmakranamarble?gwpx=MXVvNm5zc3Exa2N1",
