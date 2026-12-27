@@ -4,7 +4,7 @@ const CONFIG = {
   phone: "+91 7976914414",
   email: "info@gehlotartmakranamarble.com",
   address: "Bye Pass Road, Near Gurudwara, Makrana, Rajasthan 341505, India",
-  map: "https://www.google.com/maps/search/?api=1&query=Reliance+Petrol+Pump+Borwar+Bypass+Road+Makrana+Rajasthan+341505",
+  map: "https://www.google.com/maps?q=Gehlot%20Art%20Makrana%20Marble&output=embed+Makrana+Rajasthan+341505",
   instagram: "https://www.instagram.com/gehlotartmakranamarble?gwpx=MXVvNm5zc3Exa2N1",
   facebook: "https://www.facebook.com/share/1AEKToWCpy/",
   youtube: "https://youtube.com/@gehlotartmakranamarble?si=RlhPAsNGDj_ovlYi",
